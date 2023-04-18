@@ -1,4 +1,5 @@
 1. Explain what the simple List component does.
+
 Ans : 
 
 List used to render items list passed as array obj to the props.
@@ -9,6 +10,7 @@ The simple List component is a React component that takes an array of items as p
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 2. There are a few problems/warnings with the code:
+
 Ans : 
 
 Items in WrappedListComponent function should be define properly,  it should be null initially like ' usestate(null)'   
@@ -81,6 +83,7 @@ export default List;
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 3. Please fix, optimize, and/or modify the component as much as you think is necessary.
+
 
 Ans : 
 
